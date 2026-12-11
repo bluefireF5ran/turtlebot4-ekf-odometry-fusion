@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.svg" alt="How much does an EKF fix bad wheel odometry: trajectory error 4.27 to 0.30 m" width="100%"></p>
+
 # How much does an EKF fix bad wheel odometry? A measured experiment on a TurtleBot 4
 
 Nav2 navigation with SLAM and AMCL, plus a controlled experiment on sensor fusion with
@@ -6,6 +8,8 @@ differential-drive robot, fused with a gyroscope in an Extended Kalman Filter (E
 measured against the simulator's ground-truth pose.
 
 **Everything runs in simulation** (ROS 2 Jazzy, Gazebo Harmonic, TurtleBot 4, Ubuntu 24.04).
+
+**[Results](#main-results) · [How it works](#how-it-works) · [Run it](#running-it) · [Limitations](#limitations) · [Layout](#repository-layout)**
 
 ![Absolute trajectory error by condition](figuras/ate_condiciones.png)
 
